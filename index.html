@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jogo da Memória</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <main class="container">
+        <header class="cabecalho">
+            <h1>Jogo da Memória</h1>
+            
+            <section class="painel-controle" aria-label="Informações da partida">
+                <div class="indicador">
+                    <span class="rotulo">Tentativas</span>
+                    <strong id="contador-tentativas">0</strong>
+                </div>
+                <div class="indicador">
+                    <span class="rotulo">Pares</span>
+                    <strong id="contador-pares">0 / 8</strong>
+                </div>
+                <div class="indicador">
+                    <span class="rotulo">Tempo</span>
+                    <strong id="cronometro">120s</strong>
+                </div>
+                <button id="btn-reiniciar" class="btn-acao" type="button">Iniciar / Reiniciar</button>
+            </section>
+        </header>
+
+        <section id="tabuleiro" class="tabuleiro" aria-label="Tabuleiro de cartas"></section>
+
+        <div id="modal-fim-jogo" class="modal oculto" role="dialog" aria-modal="true">
+            <div class="modal-conteudo">
+                <h2 id="titulo-resultado">Fim de Jogo</h2>
+                <p id="mensagem-resultado"></p>
+                <button id="btn-jogar-novamente" class="btn-acao" type="button">Jogar Novamente</button>
+            </div>
+        </div>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
